@@ -23,10 +23,12 @@ public class equalsAndHashCodePractice {
             if (this == o){
                 return true;
             }
-            if (!(o instanceof Student)){
+            if (!(o instanceof Student)){ //check kar raha h ki id is int only
                 return false;
             }
-            Student s = (Student) o;
+            // if above code ke andar check nhi kara hota to yaha pr 
+            // ClassCastException error aajata 
+            Student s = (Student) o; //type casting of object
             return id == s.id && Objects.equals(name, s.name);
         }
 
