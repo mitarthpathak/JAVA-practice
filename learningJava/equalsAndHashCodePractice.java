@@ -1,5 +1,15 @@
 package learningJava;
 
+
+// now let's study the equals() and the hashCode() functions:
+// equals() -> compare two objects like a.equals(b) is exactly a==b 
+// but the difference is that by == we check the datatype and variable name only and not the inside content
+// of a string but with equals we check the two strings from inside
+
+
+// but the equals fails in the comparision between the two objects of same classes so we override it 
 public class equalsAndHashCodePractice {
-    
+    public static void main(String args[]){
+
+    }
 }
