@@ -2,10 +2,6 @@ package learningJava;
 
 import java.util.concurrent.*;
 
-//smallest part of a process
-
-import java.util.concurrent.Executors;
-
 //there are 2 types of threads in java
 //      1. normal thread(platform thread)
 //      2. virtual thread
@@ -19,7 +15,7 @@ import java.util.concurrent.Executors;
 public class threads{
         public static void main(String args[]){
             final int NTASKS = 100;
-            ExecutorService service - Executors.newVirtualThreadPerTaskExecutor();
+            ExecutorService service = Executors.newVirtualThreadPerTaskExecutor();
             
         }
 }
