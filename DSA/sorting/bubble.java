@@ -1,17 +1,23 @@
 package sorting;
 
 public class bubble {
-    public void BubbleSort(int[] nums){
+    public static void BubbleSort(int[] nums){
         int[] temp = nums;
+        int tpp=0;
         int count =0, min =0;
-        for (int n:nums){
-            count++;
-        }
-        for (int i=0;i<count;i++){
-            if(nums[i] < min){
-                min = nums[i];
+        for (int i=0;i<nums.length-1;i++){
+            for (int j=0;j<nums.length - i -1 ; j++){
+                if (nums[j]> nums[j+1]){
+                    tpp = nums[j];
+                    nums[j]= nums[j+1];
+                    nums[j+1]= tpp;
+                }
             }
         }
+        for (int n:nums){
+            System.out.println(n);
+        }
+
     }
     public static void main(String args[]){
         int[] nums = {61,2,1,3,12};
