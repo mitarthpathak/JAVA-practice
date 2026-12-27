@@ -1,5 +1,7 @@
 package learningJava;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Objects;
 
 // now let's study the equals() and the hashCode() functions:
@@ -43,9 +45,18 @@ public class equalsAndHashCodePractice {
 //hashmap: an array
     //it consist of hash |key | value | next 
     //here hash is the starting node and next is next node just as linkedlist
-    
+// the syntax for hashmap
+// Map<K,V> table = new HashMap<>();
 
     public static void main(String args[]){
-        
+        Map<String, String> table = new HashMap<>();
+        table.put("first", "value");
+        System.out.println(table.get("first"));
+        //for printing the size ->
+        int hash = "first".hashCode();
+        int n = 16;
+        int index = hash & (n - 1);
+        // to print the hashcode we say key.hashcode
+        System.out.println("first".hashCode());
     }
 }
