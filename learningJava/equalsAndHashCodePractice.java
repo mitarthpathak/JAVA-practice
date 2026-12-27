@@ -32,10 +32,13 @@ public class equalsAndHashCodePractice {
             return id == s.id && Objects.equals(name, s.name);
         }
 
+
+        //hashcodes are just hashing we did in DSA
+        //hash = number %10
         @Override
         public int hashCode(){
             return Objects.hash(id, name);
-            
+
         }
     } 
     public static void main(String args[]){
