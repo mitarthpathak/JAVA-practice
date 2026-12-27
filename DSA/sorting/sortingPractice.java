@@ -1,6 +1,6 @@
 package sorting;
 
-public class bubble {
+public class sortingPractice {
     public static void BubbleSort(int[] nums){
         int[] temp = nums;
         int tpp=0;
@@ -19,6 +19,8 @@ public class bubble {
         }
 
     }
+    
+    
     public static void main(String args[]){
         int[] nums = {61,2,1,3,12};
         BubbleSort(nums);
