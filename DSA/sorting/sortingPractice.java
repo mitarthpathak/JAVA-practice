@@ -21,8 +21,28 @@ public class sortingPractice {
     }
     
     
+    public static void SelectionSort(int[] nums) {
+        for (int i = 0; i < nums.length - 1; i++) {
+            int minIndex = i;
+
+            for (int j = i + 1; j < nums.length; j++) {
+                if (nums[j] < nums[minIndex]) {
+                    minIndex = j;
+                }
+            }
+
+            int temp = nums[i];
+            nums[i] = nums[minIndex];
+            nums[minIndex] = temp;
+        }
+
+        for (int num : nums) {
+            System.out.println(num);
+        }
+    }
     public static void main(String args[]){
         int[] nums = {61,2,1,3,12};
-        BubbleSort(nums);
+        // BubbleSort(nums);
+        SelectionSort(nums);
     }
 }
