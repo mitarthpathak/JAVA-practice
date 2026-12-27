@@ -32,7 +32,6 @@ public class equalsAndHashCodePractice {
             return id == s.id && Objects.equals(name, s.name);
         }
 
-
         //hashcodes are just hashing we did in DSA
         //hash = number %10
         @Override
@@ -40,6 +39,12 @@ public class equalsAndHashCodePractice {
             return Objects.hash(id, name);
         }
     } 
+
+//hashmap: an array
+    //it consist of hash |key | value | next 
+    //here hash is the starting node and next is next node just as linkedlist
+    
+
     public static void main(String args[]){
         
     }
