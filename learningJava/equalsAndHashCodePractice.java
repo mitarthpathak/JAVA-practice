@@ -38,7 +38,6 @@ public class equalsAndHashCodePractice {
         @Override
         public int hashCode(){
             return Objects.hash(id, name);
-
         }
     } 
     public static void main(String args[]){
