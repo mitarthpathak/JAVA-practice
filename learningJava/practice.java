@@ -103,15 +103,14 @@ public class practice {
         for (int i=0; i<nums2.length;i++){
             nums2[i]=sc.nextInt();
         }
-        int sizeOfNumOfTotal = nums1.length + nums2.length, c =0;
+        int sizeOfNumOfTotal = nums1.length + nums2.length;
         int nums3[] = new int[sizeOfNumOfTotal];
-        for (int i=0;i<sizeOfNumOfTotal-1;i++){
-            if (i<=nums1.length-1){
+        for (int i = 0; i < sizeOfNumOfTotal; i++) {
+            if (i < nums1.length) {
                 nums3[i] = nums1[i];
             }
             else {
-                nums3[i] = nums2[c];
-                c++;
+                nums3[i] = nums2[i - nums1.length];
             }
         }
         for (int n:nums3){
