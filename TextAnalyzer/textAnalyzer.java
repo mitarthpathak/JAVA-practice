@@ -68,13 +68,36 @@ class StringOperationsClass{
         System.out.println("the total number of special cases are : " + count);
     }
     public static void CountWhiteSpaces(String s){
-        
+        int count =0;
+        for (char c:s.toCharArray()){
+            if(Character.isWhitespace(c)){
+                count++;
+            }
+        }
+        System.out.println("the total whitespaces are: " + count);
     }
     public static void CountVowelAndConstants(String s){
-        
+        int countVowels =0, countConstants=0;
+        for (char c:s.toCharArray()){
+            if("aeiouAIEOU".indexOf(c) != -1){
+                countVowels++;
+            }
+            else if (Character.isLetter(c)){
+                countConstants++;
+            }
+        }
+        System.out.println("the total count of vowels are : " + countVowels);
+        System.out.println("the total count of Constants are : " + countConstants);
     }
-    public static void CountPalindromes(String s){
+    public static void CheckPalindromes(String s){
+        char sTemp[] = new char[s.length()];
+        int counter = s.length()-1;
+        for (char c:s.toCharArray()){
+            sTemp[counter] = c;
+            counter--;
+        }
         
+
     }
     public static void RemoveSpaces(String s){
         
@@ -82,9 +105,7 @@ class StringOperationsClass{
     public static void StringLength(String s){
         
     }
-    public static void Exit(){
-        break;
-    }
+    
 }
 
 public class textAnalyzer {
