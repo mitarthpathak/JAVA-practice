@@ -84,7 +84,7 @@ class StringOperationsClass{
         }
         System.out.println("the total whitespaces are: " + count);
     }
-    public static void CountVowelAndConstants(String s){
+    public static void CountVowelAndConsonants(String s){
         int countVowels =0, countConstants=0;
         for (char c:s.toCharArray()){
             if("aeiouAIEOU".indexOf(c) != -1){
@@ -180,10 +180,10 @@ public class textAnalyzer {
             soc.CountSpecialCharacters(value);
         }
         else if(choice==9){
-            soc.CountWhiteSpaces(value);;
+            soc.CountWhiteSpaces(value);
         }
         else if(choice==10){
-            soc.CountVowelAndConstants(value);           
+            soc.CountVowelAndConsonants(value);           
         }
         else if(choice==11){
             soc.CheckPalindromes(value);
@@ -200,6 +200,7 @@ public class textAnalyzer {
         else {
             System.out.println("enter only form the above options");
         }
+        sc.close();
         }
     }
 }
