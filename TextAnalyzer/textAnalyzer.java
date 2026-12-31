@@ -96,14 +96,27 @@ class StringOperationsClass{
             sTemp[counter] = c;
             counter--;
         }
-        
+        String temp = sTemp.toString();
+            if (!(temp==s)){
+                System.out.println("not a palindrome");
+            }
+            else 
+            if ((temp==s)){
+                System.out.println("it is a palindrome");
+            }
 
     }
     public static void RemoveSpaces(String s){
-        
+        int count =0;
+        char sTemp[] = new char[s.length()];
+        for (char c:sTemp){
+            if(Character.isWhitespace(c)){
+                
+            }
+        }
     }
     public static void StringLength(String s){
-        
+        System.out.println("the length of the array is : " + s.length());
     }
     
 }
