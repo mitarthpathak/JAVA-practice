@@ -10,14 +10,16 @@ class StringOperationsClass{
         System.out.println("the string in lower is: " + s.toLowerCase());
     }
     public static void ToggleCharacters(String s){
-        String sTemp = s;
-        for (char c:sTemp.toCharArray()){
+        char[] sTemp = new char[s.length()];
+        int count =0;
+        for (char c:s.toCharArray()){
             if (Character.isUpperCase(c)){
-                Character.toLowerCase(c);
+                sTemp[count] = Character.toLowerCase(c);
             }
             else if (Character.isLowerCase(c)){
-                Character.toUpperCase(c);
+                sTemp[count] = Character.toUpperCase(c);
             }
+            count++;
         }
         System.out.println("the string after toggling is: " + sTemp);
     }
@@ -28,7 +30,10 @@ class StringOperationsClass{
             sTemp[counter] = c;
             counter--;
         }
-        System.out.println("the reversedString is: " + sTemp);
+        System.out.println("the reversedString is: ");
+        for (char ch:sTemp){
+            System.out.print(ch);
+        }
     }
     public static void CountUpperCase(String s){
         int count =0;
@@ -96,24 +101,24 @@ class StringOperationsClass{
             sTemp[counter] = c;
             counter--;
         }
-        String temp = sTemp.toString();
-            if (!(temp==s)){
+        String temp = new String(sTemp);
+            if (!(temp.equals(s))){
                 System.out.println("not a palindrome");
             }
             else 
-            if ((temp==s)){
+            if ((temp.equals(s))){
                 System.out.println("it is a palindrome");
             }
 
     }
     public static void RemoveSpaces(String s){
-        int count =0;
-        char sTemp[] = new char[s.length()];
-        for (char c:sTemp){
-            if(Character.isWhitespace(c)){
-                
+        String sTemp = "";
+        for (char c : s.toCharArray()) {
+            if (!Character.isWhitespace(c)) {
+                sTemp += c;
             }
         }
+        System.out.println("the removed spaces version is: " + sTemp);
     }
     public static void StringLength(String s){
         System.out.println("the length of the array is : " + s.length());
@@ -157,37 +162,40 @@ public class textAnalyzer {
             soc.ToggleCharacters(value);
         }
         else if(choice==4){
-            
+            soc.ReverseString(value);
         }
         else if(choice==5){
-            
+            soc.CountUpperCase(value);
         }
         else if(choice==6){
-            
+            soc.CountLowerCases(value);
         }
         else if(choice==7){
-            
+            soc.Countdigits(value);
         }
         else if(choice==8){
-            
+            soc.CountSpecialCharacters(value);
         }
         else if(choice==9){
-            
+            soc.CountWhiteSpaces(value);;
         }
         else if(choice==10){
-            
+            soc.CountVowelAndConstants(value);           
         }
         else if(choice==11){
-            
+            soc.CheckPalindromes(value);
         }
         else if(choice==12){
-            
+            soc.RemoveSpaces(value);
         }
         else if(choice==13){
-            
+            soc.StringLength(value);
         }
         else if(choice==0){
-            
+            break;
+        }
+        else {
+            System.out.println("enter only form the above options");
         }
         }
     }
