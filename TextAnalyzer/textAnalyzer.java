@@ -19,9 +19,12 @@ class StringOperationsClass{
             else if (Character.isLowerCase(c)){
                 sTemp[count] = Character.toUpperCase(c);
             }
+            else{
+                sTemp[count] = c;
+            }
             count++;
         }
-        System.out.println("the string after toggling is: " + sTemp);
+        System.out.println("the string after toggling is: " + new String(sTemp));
     }
     public static void ReverseString(String s){
         char sTemp[] = new char[s.length()];
