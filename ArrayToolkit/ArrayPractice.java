@@ -1,4 +1,4 @@
-package learningJava;
+package ArrayToolkit;
 
 import java.util.*;
 
