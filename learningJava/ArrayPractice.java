@@ -2,7 +2,7 @@ package learningJava;
 
 import java.util.*;
 
-public class practice {
+public class ArrayPractice {
     public static void main(String args[]){
         System.out.println("enter an array");
         Scanner sc = new Scanner(System.in);
